@@ -6,12 +6,12 @@ In order to measure completeness, we compare the outcome of found string literal
 
 ### Construct Validity
 In absence of ground truth for string literal coverage, we use a heuristic in order to determine whether or not a string literal is an output candidate. The heuristic considers the following properties of a prospective output candidate to satisfy at least one of these conditions:
-1. it contains at least an less-than (`<`) or a greater-than character (`>`),
-2. it does contains a blank space or
-3. it starts with an uppercase character, followed by a lowercase character.
+* it contains at least an less-than (`<`) or a greater-than character (`>`),
+* it does contains a blank space or
+* it starts with an uppercase character, followed by a lowercase character.
 Additionally, we exclude string literals that do at least satisfy one of the following two criteria:
-1. it contains an underscore character (`_`) or
-2. it is written in CamelCase.
+* it contains an underscore character (`_`) or
+* it is written in CamelCase.
 For this heuristic we manually evaluated precision and recall from a sample of 150 string literals of the PHP corpus. For our corpus of PHP systems precision was 92.19 % and recall was 74.68 %.
 
 Comparable analysis was performed by XX, hence we included the case study's projects in our PHP corpus.
