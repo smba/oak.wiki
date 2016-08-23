@@ -9,6 +9,7 @@ In absence of ground truth for string literal coverage, we use a heuristic in or
 * it contains at least an less-than (`<`) or a greater-than character (`>`),
 * it does contains a blank space or
 * it starts with an uppercase character, followed by a lowercase character.
+
 Additionally, we exclude string literals that do at least satisfy one of the following two criteria:
 * it contains an underscore character (`_`) or
 * it is written in CamelCase.
