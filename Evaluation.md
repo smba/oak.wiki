@@ -17,6 +17,8 @@ For this heuristic we manually evaluated precision and recall from a sample of 1
 
 Comparable analysis was performed by XX, hence we included the case study's projects in our PHP corpus.
 
+[Coverage Evaluation](https://docs.google.com/spreadsheets/d/1hNzJ5FL-eyfdkPOxFNKNW4lhLF43D8909gZ4NVGPH3k/edit#gid=0)
+
 ## Correctness
 In order to evaluate correctness of our analysis we measure syntactical compliance.
 Therefore we transform predicted output by our analysis to a regular expression where
