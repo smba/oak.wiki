@@ -1,3 +1,5 @@
+# Failed include expressions
+
 ```php
 // home/stefan/git/oak/edu.cmu.cs.oak/bin/drupal/modules/statistics/statistics.php,15
 define('DRUPAL_ROOT', substr($_SERVER['SCRIPT_FILENAME'], 0, strpos($_SERVER['SCRIPT_FILENAME'], '/modules/statistics/statistics.php')));
