@@ -18,6 +18,7 @@ include_once DRUPAL_ROOT . '/includes/bootstrap.inc';
           require_once DRUPAL_ROOT . '/' . $router_item['include_file'];
 ```
 ```php
+// home/stefan/git/oak/edu.cmu.cs.oak/bin/drupal/includes/theme.inc,1065
 function theme($hook, $variables = array()) {
   // If called before all modules are loaded, we do not necessarily have a full
   // theme registry to work with, and therefore cannot process the theme
