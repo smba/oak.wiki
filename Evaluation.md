@@ -1,5 +1,5 @@
 # Measurements
-For the analysis performed by Oak, we measure completeness and correctness with respect to the generated output. To do so, we approach both measurements with different metrics.
+For the analysis performed by Oak, we measure completeness with respect to the generated output. To do so, we approach both measurements with different metrics.
 
 ## Completeness
 In order to measure completeness, we compare the outcome of found string literals to those who are expected to be part of the output: A string literal is called an output candidate if there exists an execution path from at least one entry point to an output-generating statement (e.g., `echo` or `print`) with the result that this literal is part of the program’s output.
