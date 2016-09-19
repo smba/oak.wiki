@@ -21,7 +21,8 @@ function fac($n) {
 $x = input(); // unknown function --> symbolic return value α
 $y = fac($x); // recursive function --> Choice(α == 0, 1, α * β[fac(α)])
 ```
-
+### Control flow
+Last, we take a look at branching and looping. For branching control flow, we might not always decide which branch to take (in this example, `unknown_function()` returns a symbolic value). So we are either bound to executing both paths under a corresponding path condition, or to decide whether a path is infeasible (i.e. a path condition cannot be true). We did not implement the latter approach so far.
 ```php
 if (unknown_function()) {
    $x = 0;
@@ -30,6 +31,7 @@ if (unknown_function()) {
 }
 echo $x; // --> Choice(α[unknown_function()], 0, 1) or β[...]
 ```
+For this example, after splitting the control flow, we have two branches with definitions for variable `$x`. After merging the two different program states, we have one conditional definition for `$x` which is a choice value, thus, `0` if `unknown_function()` returns `true`, and `1` if `unknown_function()` returns `false`.
 ```php
 while ($condition) {
    echo "iteration";
