@@ -13,7 +13,12 @@ if (unknown_function()) {
 }
 echo $x; // --> Choice(α[unknown_function()], 0, 1) or β[...]
 ```
-
+```php
+while ($condition) {
+   echo "iteration";
+   ...
+}
+```
 ```php
 function fac($n) {
    if ($n == 0) { return 1; }
