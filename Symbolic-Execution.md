@@ -40,6 +40,7 @@ while ($condition) {
    ...
 }
 ```
+## Accuracy
+During the implementation of the symbolic interpreter, we started implementing additional concrete execution features including `foreach` loops, advanced array support (nesting (`$a['b']['c']`), a couple of standard library functions and modifying/resolving choices of arrays and arrays containing choices).
 
-* Control flow splitting / merging, loops, choices
-# MultiSE vs Path splitting, degree of accuracy, concolic execution
+These features can be removed from the interpreter by deselecting the corresponding features from the configuration.
