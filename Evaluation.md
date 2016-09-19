@@ -22,6 +22,13 @@ function button() {
    echo "<button label='Click me' />";
    echo "</form>";
 }
+
+$title = "<h1>Wiki page</h1>";
+$title_ = unknown_function($title);
+
+$subtitle = "<h2>Sub</h2>";
+
+echo $title_ . $subtitle; // Symbol[unknown_function()] . "<h2>Sub</h2>"
 ```
 
 We evaluated reach and output coverage respectively for different PHP systems, the results can be found [here](https://docs.google.com/spreadsheets/d/1hNzJ5FL-eyfdkPOxFNKNW4lhLF43D8909gZ4NVGPH3k/edit#gid=0).
