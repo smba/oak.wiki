@@ -32,6 +32,8 @@ if (unknown_function()) {
 echo $x; // --> Choice(α[unknown_function()], 0, 1) or β[...]
 ```
 For this example, after splitting the control flow, we have two branches with definitions for variable `$x`. After merging the two different program states, we have one conditional definition for `$x` which is a choice value, thus, `0` if `unknown_function()` returns `true`, and `1` if `unknown_function()` returns `false`.
+
+For loops in general (`foreach`, `while`, `for`, `do-while`), we only execute the loop block only once since we do not know how often a loop might have to be executed. 
 ```php
 while ($condition) {
    echo "iteration";
