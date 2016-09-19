@@ -18,6 +18,9 @@ In order to measure how good our approximated symbolic output is, we measure its
 
 ```php
 function button() {
+   echo "<form>";
+   echo "<button label='Click me' />";
+   echo "</form>";
 }
 ```
 
