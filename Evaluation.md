@@ -16,4 +16,9 @@ In order to measure how good our approximated symbolic output is, we measure its
 
 **Output coverage** describes the ratio of output candidates that are part of the symbolic output and the total number of output candidates in the system. By definition, the output coverage is not greater than the reach coverage. The ratio of output and reach coverage indicates the loss of reached ("touched") string literals and the actual output (coverage loss).
 
+```php
+function button() {
+}
+```
+
 We evaluated reach and output coverage respectively for different PHP systems, the results can be found [here](https://docs.google.com/spreadsheets/d/1hNzJ5FL-eyfdkPOxFNKNW4lhLF43D8909gZ4NVGPH3k/edit#gid=0).
