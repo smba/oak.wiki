@@ -5,6 +5,14 @@ $x = input(); // unknown function --> symbolic return value α[input()]
 $y = 2;
 $z = $x + $y; // α + 2, unevaluatable --> new symbolic value β[α + 2]
 ```
+```php
+if (unknown_function()) {
+   $x = 0;
+} else {
+   $x = 1;
+}
+echo $x; // --> Choice(α[unknown_function()], 0, 1)
+```
 
 ```php
 function fac($n) {
