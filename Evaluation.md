@@ -31,4 +31,10 @@ $subtitle = "<h2>Sub</h2>";
 echo $title_ . $subtitle; // Symbol[unknown_function()] . "<h2>Sub</h2>"
 ```
 
+Considering the example snippet above, we can see that 
+* the function `unknown_function()` is never called, thus its output is dead code
+* variable `$title` is passed to an unknown function and its return value consequently will be symbolic (`$title_`)
+* variable `subtitle` will be part of the output.
+So, we have five output candidates of which two will actually be reached during the execution and only one will be part of the output. Hence, for this snippet the reach coverage is  2/5 or 40 % and the output coverage is 1/5 or 10 %.
+
 We evaluated reach and output coverage respectively for different PHP systems, the results can be found [here](https://docs.google.com/spreadsheets/d/1hNzJ5FL-eyfdkPOxFNKNW4lhLF43D8909gZ4NVGPH3k/edit#gid=0).
