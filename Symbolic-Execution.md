@@ -11,7 +11,7 @@ if (unknown_function()) {
 } else {
    $x = 1;
 }
-echo $x; // --> Choice(α[unknown_function()], 0, 1)
+echo $x; // --> Choice(α[unknown_function()], 0, 1) or β[...]
 ```
 
 ```php
