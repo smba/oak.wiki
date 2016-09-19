@@ -7,13 +7,11 @@ $z = $x + $y; // α + 2, unevaluatable --> new symbolic value β
 ```
 
 ```php
-function fib($n) {
-   if ($n < 2) { 
-      return 1; 
-   }
-   else { 
-      return fib($n - 1) + fib($n - 2)
-   }
+function fac($n) {
+   if ($n == 0) {
+      return 1;
+   else {
+      return $n * fac($n - 1);
 }
 $x = input(); // unknown function --> symbolic return value α
 $y = fib($x);
