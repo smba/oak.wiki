@@ -7,7 +7,9 @@ In order to measure completeness, we compare the outcome of found string literal
 ### Construct Validity
 In absence of ground truth for string literal coverage, we use a heuristic in order to determine whether or not a string literal is an output candidate. The heuristic considers the following properties of a prospective output candidate to contain at least an less-than (`<`) or a greater-than character (`>`) or both.
 
-For this heuristic we manually evaluated precision and recall from a sample of 400 string literals of the PHP corpus. For our corpus of PHP systems [precision](https://en.wikipedia.org/wiki/Precision_and_recall) was ~94% and [recall](https://en.wikipedia.org/wiki/Precision_and_recall) was ~51%.
+For this heuristic we manually evaluated precision and recall from a sample of 400 string literals of the PHP corpus. For our corpus of PHP systems [precision](https://en.wikipedia.org/wiki/Precision_and_recall) was ~94% and [recall](https://en.wikipedia.org/wiki/Precision_and_recall) was ~51%. Thus, our analysis in precise in that we have ~ 6% responsive false positives and that half of the relevant output actually responds to our heuristic. We attempted to further optimize the heuristic and reached ~70% recall, nevertheless the results became rather imprecise. 
+
+We hence expect the symbolic interpreter to only generate output, that does not have more than 50% non-responsive output, this was the case for any system we analysed so far.
 
 ## Reach Coverage / Output coverage
 In order to measure how good our approximated symbolic output is, we measure its similarity to the expected output (all output candidates). This is addressed by two different metrics, reach coverage and output coverage.
