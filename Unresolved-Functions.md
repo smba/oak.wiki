@@ -3,7 +3,7 @@ These 25 functions weren't called although they were defined:
 
 * `sitemap` (static method) not directly called
 * `textarea` static class method, called multiple times
-* `set_hash`
+* `set_hash` not called directly
 * `set_form`
 * `format`
 * `DB_CATEGORIES`
