@@ -1,3 +1,4 @@
+These 25 functions in Nibbleblog weren't called although they were defined:
 ```
 sitemap
 
