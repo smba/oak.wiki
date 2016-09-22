@@ -1,4 +1,5 @@
-These 25 functions in Nibbleblog weren't called although they were defined:
+These 25 functions weren't called although they were defined:
+## Nibbleblog
 ```
 sitemap
 
@@ -27,7 +28,7 @@ set_settings
 ajax_header
 ```
 
-Drupal
+## Drupal
 ```
 search_reindex_confirm
 hook_field_formatter_settings_form
